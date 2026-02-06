@@ -1,0 +1,92 @@
+*{
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  margin: 0;
+  background: #f4f6f8;
+}
+
+/* Layout */
+.app{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header, .footer{
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+.section{
+  flex: 1;
+  padding: 20px;
+}
+
+/* Table */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th{
+  background: #2563eb;
+  color: white;
+  padding: 10px;
+}
+
+td{
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover{
+  background: #e0f2fe;
+  cursor: pointer;
+}
+
+/* Modal */
+.overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal{
+  width: 450px;
+  background: white;
+  border-radius: 8px;
+}
+
+.modalHeader{
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.modalHeader button{
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.modalBody{
+  padding: 15px;
+}
+
+.modalBody div{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
